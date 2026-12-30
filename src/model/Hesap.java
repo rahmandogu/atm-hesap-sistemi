@@ -29,7 +29,7 @@ public class Hesap {
         this.hataliGirisSayisi = hataliGirisSayisi;
     }
 
-    // PIN degeri dosyada acik metin yerine SHA-256 ozeti olarak tutulur
+    // PIN bilgisi dosyada SHA-256 ozeti olarak tutulur
     public static String pinHashle(String pin) {
         try {
             MessageDigest md = MessageDigest.getInstance("SHA-256");
